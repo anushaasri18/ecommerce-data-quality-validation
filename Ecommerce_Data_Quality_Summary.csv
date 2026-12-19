@@ -1,0 +1,15 @@
+Validation Rule,Issues Found,Status
+Blank Customer IDs,0,PASS
+Duplicate Order IDs (extra occurrences),20,FAIL
+Invalid or Zero Unit Prices,0,PASS
+Invalid Order Dates,0,PASS
+Negative Quantities,0,PASS
+Invalid Discount Percentages,0,PASS
+Invalid Review Scores,0,PASS
+Negative Final Amounts,0,PASS
+Invalid Shipping Days,0,PASS
+Incorrect Total Amounts,0,PASS
+Incorrect Final Amounts,0,PASS
+Incorrect Weekdays,0,PASS
+Incorrect Seasons,0,PASS
+Incorrect Discount Amounts,0,PASS
